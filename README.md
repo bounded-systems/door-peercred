@@ -15,6 +15,12 @@ nix build .#peercred         # via nix (what claude-box uses)
 cargo build --release        # or directly
 ```
 
+## Usage
+
+```sh
+peercred --frontend /run/launcherd.sock --backend /tmp/launcherd.sock
+```
+
 claude-box pins this repo as an input and builds the binary from a vendored mirror — the same
 pinned-source pattern as `guest-room` / `door-kit`. There is no published artifact (the binary is
 built from source by each consumer).
